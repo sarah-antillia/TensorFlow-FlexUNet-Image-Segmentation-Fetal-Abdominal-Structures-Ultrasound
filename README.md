@@ -1,7 +1,7 @@
 <h2>TensorFlow-FlexUNet-Image-Segmentation-Fetal-Abdominal-Structures-Ultrasound (2026/08/27)</h2>
 Sarah T.  Arai<br>
 Software Laboratory antillia.com<br><br>
-This is the first experiment of Image Segmentation for <b>Fetal-Abdominal-Structures</b> 
+This is the first experiment of Image Segmentation for <b>Fetal Abdominal Structures Ultrasound</b> 
 </a> based on our <a href="https://github.com/sarah-antillia/TensorFlow-FlexUNet-Image-Segmentation-Model">
 TensorFlow-FlexUNet-Image-Segmentation-Model</a> 
 (TensorFlow Flexible UNet Image Segmentation Model for Multiclass) , 
